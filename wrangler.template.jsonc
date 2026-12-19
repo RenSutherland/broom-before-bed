@@ -1,0 +1,11 @@
+{
+  "name":"broom-before-bed-public-playtest",
+  "main":"worker.mjs",
+  "compatibility_date":"2026-12-19",
+  "workers_dev":false,
+  "preview_urls":false,
+  "assets":{"directory":".","binding":"ASSETS","run_worker_first":["/","/api/cottage/lists","/api/cottage/lists/*"]},
+  "d1_databases":[{"binding":"BBB_PLAYTEST_DB","database_name":"broom-before-bed-public-playtest","database_id":"APPROVED_NEW_DATABASE_UUID"}],
+  "vars":{"BBB_CANONICAL_ORIGIN":"APPROVED_REN_ORIGIN"},
+  "routes":[{"pattern":"APPROVED_REN_HOST","custom_domain":true}]
+}
